@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Chakra Petch', serif;
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  /* background-color: #f5f5f5; */
+}
+
+@font-face {
+  font-family: 'Makebond';
+  src: url('/fonts/Brush King.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+.font-makeBond {
+  font-family: 'brush king', sans-serif;
+}
+
+.light {
+  --background: 255, 255, 255;
+  --primary: 34, 34, 34;
+  --secondary: 121, 223, 41;
+  --lime: 149, 255, 100;
+}
+.dark {
+  --background: 0, 0, 0;
+  --primary: 121, 223, 41;
+  --secondary: 34, 34, 34;
+}
+/* 149, 255, 100 */
+body.light {
+  background-color: rgb(var(--shadeOfGrayishWhite));
+  color: rgb(var(--solidBlack));
+}
+
+body.dark {
+  background-color: rgb(var(--solidBlack));
+  color: rgb(var(--shadeOfGray));
+}
